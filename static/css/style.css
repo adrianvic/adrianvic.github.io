@@ -219,7 +219,7 @@ code {
     width: 60vw;
     padding-top: 1em;
     padding-bottom: 1em;
-    overflow: scroll;
+    overflow: hidden;
 }
 
 #kuma {
